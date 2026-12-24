@@ -17,7 +17,7 @@ a { color: var(--green); text-underline-offset: .18em; }
 .top { display: flex; justify-content: flex-end; gap: 1.75rem; font: 500 .9375rem/1.4 var(--sans); }
 .lang { display: flex; gap: 1rem; }
 .lang [aria-current] { color: var(--slate); }
-.print-contact { display: none; }
+.print-contact, .print-summary { display: none; }
 
 h1, h2, h3, dt, .date, .role { font-family: var(--sans); }
 h1, h2 { color: var(--green); }
@@ -153,6 +153,7 @@ section > .dot { left: var(--line-x); top: .95rem; --dot-size: 1.2rem; }
   .top, .story, .places, .contact-section, summary, #thread, .js .way, .dot, h1 .dot.start, .layer::before, .layer::after { display: none; }
   h1 { margin: 0; font-size: 23pt; line-height: 1.05; letter-spacing: -.01em; }
   .print-contact { display: block; margin: .15rem 0 .55rem; font: 400 8.6pt/1.4 var(--sans); color: var(--slate); }
+  .print-summary { display: block; margin: 0; max-width: none; }
   section { margin-top: .75rem; }
   h2 { margin: 0 0 .3rem; padding-bottom: .1rem; border-bottom: 1px solid var(--slate); font-size: 11pt; break-after: avoid; }
   .entry, .project { break-inside: avoid; }
